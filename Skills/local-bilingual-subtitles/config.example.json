@@ -1,0 +1,16 @@
+{
+  "python": "",
+  "workspace_root": "C:/subtitle-work",
+  "whisper_config": "",
+  "model_path": "C:/models/whisper/large-v3-turbo.pt",
+  "ffmpeg": "",
+  "ollama_url": "http://127.0.0.1:11434",
+  "ollama_model": "qwen3.5:9b",
+  "device": "auto",
+  "chunk_seconds": 600,
+  "translation_workers": 2,
+  "request_timeout": 180,
+  "translation_attempts": 3,
+  "num_ctx": 4096,
+  "keep_alive": "5m"
+}
